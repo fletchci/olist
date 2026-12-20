@@ -1,0 +1,43 @@
+{
+    "best_features": [
+        "seller_state",
+        "customer_state",
+        "route",
+        "items_count",
+        "sellers_count",
+        "total_price",
+        "purchase_weekday",
+        "purchase_month",
+        "mean_distance_km",
+        "max_distance_km",
+        "min_distance_km",
+        "missing_distance_count",
+        "total_weight_g",
+        "mean_weight_g",
+        "max_weight_g",
+        "total_volume_cm3",
+        "max_volume_cm3",
+        "category_count",
+        "missing_weight_count",
+        "missing_volume_count",
+        "seller_history_mean_days",
+        "seller_history_max_days",
+        "seller_history_min_count",
+        "sellers_without_history",
+        "route_history_count",
+        "route_history_mean_days"
+    ],
+    "cat_features": [
+        "seller_state",
+        "customer_state",
+        "route"
+    ],
+    "best_params": {
+        "iterations": 400,
+        "depth": 8,
+        "learning_rate": 0.019148419778455543,
+        "l2_leaf_reg": 13.35586589128071,
+        "random_strength": 0.21317269379082612
+    },
+    "catboost_correction_v2": 5.663290532749361
+}
