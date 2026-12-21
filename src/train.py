@@ -2,8 +2,8 @@ from pathlib import Path
 import json
 from catboost import CatBoostRegressor
 
-from Olist.src.data import load_data, prepare_orders
-from Olist.src.features import (
+from src.data import load_data, prepare_orders
+from src.features import (
     build_base_features, prepare_geolocation, build_distance_features,
     prepare_products, build_product_features, prepare_history,
     build_history_features, features_v2, cat_features)
